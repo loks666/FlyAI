@@ -100,21 +100,23 @@ func Init(g *gin.Engine, assets *webui.Assets) {
 	api.PUT("/news/status", app.ChangeEnableNewsStatus)            // 修改是否开启每日热点早报
 	api.PUT("/dormant/status", app.ChangeEnableDormantStatus)      // 修改是否开启潜水成员统计
 	api.GET("/settings", app.GetFeatureSettings)                   // 获取统一功能设置
-	api.PUT("/settings/time", app.UpdateFeatureSettingTime)        // 修改统一功能推送时间
-	api.GET("/owners", app.GetOwners)                              // 获取主人微信号
-	api.POST("/owners", app.CreateOwner)                           // 添加主人微信号
-	api.PUT("/owners/:id", app.UpdateOwner)                        // 修改主人微信号
-	api.DELETE("/owners/:id", app.DeleteOwner)                     // 删除主人微信号
-	api.GET("/bridge/status", app.GetBridgeStatus)                 // 手动刷新微信桥接器状态
-	api.PUT("/bridge/settings", app.UpdateBridgeSetting)           // 保存机器人微信号
-	api.POST("/bridge/start", app.StartBridge)                     // 启动并绑定微信桥接器
-	api.POST("/bridge/stop", app.StopBridge)                       // 停止微信桥接器
-	api.GET("/group/users", app.GetGroupUsers)                     // 获取群成员列表
-	api.POST("/sync/wechat", app.SyncWechatCatalog)                // 手动同步微信群、联系人和当前成员
-	api.POST("/tasks/weekly-rank", app.RunWeeklyRank)              // 手动发送指定群的最近7天排行榜
-	api.POST("/tasks/weekly-rank/all", app.RunAllWeeklyRanks)      // 一键发送所有已启用群的最近7天排行榜
-	api.POST("/tasks/ai-news", app.RunAINews)                      // 手动预览或发送指定群的 AI 早报
-	api.POST("/tasks/dormant", app.RunDormantReport)               // 手动预览或发送潜水成员统计
-	api.POST("/tasks/group-feature", app.RunGroupFeature)          // 手动向指定群发送某一项推送
-	api.POST("/contacts/message", app.SendDirectMessage)           // 向通讯录联系人私聊发送消息
+	api.GET("/settings/replies", app.GetReplySetting)
+	api.PUT("/settings/replies", app.UpdateReplySetting)
+	api.PUT("/settings/time", app.UpdateFeatureSettingTime)   // 修改统一功能推送时间
+	api.GET("/owners", app.GetOwners)                         // 获取主人微信号
+	api.POST("/owners", app.CreateOwner)                      // 添加主人微信号
+	api.PUT("/owners/:id", app.UpdateOwner)                   // 修改主人微信号
+	api.DELETE("/owners/:id", app.DeleteOwner)                // 删除主人微信号
+	api.GET("/bridge/status", app.GetBridgeStatus)            // 手动刷新微信桥接器状态
+	api.PUT("/bridge/settings", app.UpdateBridgeSetting)      // 保存机器人微信号
+	api.POST("/bridge/start", app.StartBridge)                // 启动并绑定微信桥接器
+	api.POST("/bridge/stop", app.StopBridge)                  // 停止微信桥接器
+	api.GET("/group/users", app.GetGroupUsers)                // 获取群成员列表
+	api.POST("/sync/wechat", app.SyncWechatCatalog)           // 手动同步微信群、联系人和当前成员
+	api.POST("/tasks/weekly-rank", app.RunWeeklyRank)         // 手动发送指定群的最近7天排行榜
+	api.POST("/tasks/weekly-rank/all", app.RunAllWeeklyRanks) // 一键发送所有已启用群的最近7天排行榜
+	api.POST("/tasks/ai-news", app.RunAINews)                 // 手动预览或发送指定群的 AI 早报
+	api.POST("/tasks/dormant", app.RunDormantReport)          // 手动预览或发送潜水成员统计
+	api.POST("/tasks/group-feature", app.RunGroupFeature)     // 手动向指定群发送某一项推送
+	api.POST("/contacts/message", app.SendDirectMessage)      // 向通讯录联系人私聊发送消息
 }

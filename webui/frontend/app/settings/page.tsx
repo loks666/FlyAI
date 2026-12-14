@@ -42,6 +42,7 @@ const bridgeStatusLabels: Record<BridgeStatus["status"], string> = {
 
 export default function SettingsPage() {
   const [settings, setSettings] = useState<FeatureSettings | null>(null)
+  const [replyEnabled, setReplyEnabled] = useState<boolean | null>(null)
   const [owners, setOwners] = useState<Owner[]>([])
   const [bridgeStatus, setBridgeStatus] = useState<BridgeStatus | null>(null)
   const [bridgeAccount, setBridgeAccount] = useState("")
@@ -56,12 +57,14 @@ export default function SettingsPage() {
     setLoading(true)
     try {
       setError("")
-      const [nextSettings, ownerResponse, nextBridgeStatus] = await Promise.all([
+      const [nextSettings, ownerResponse, nextBridgeStatus, replySetting] = await Promise.all([
         api<FeatureSettings>("/api/settings"),
         api<{ owners: Owner[] }>("/api/owners"),
         api<BridgeStatus>("/api/bridge/status"),
+        api<{ enabled: boolean }>("/api/settings/replies"),
       ])
       setSettings(nextSettings)
+      setReplyEnabled(replySetting.enabled)
       setOwners(ownerResponse.owners)
       setBridgeStatus(nextBridgeStatus)
       setBridgeAccount(nextBridgeStatus.wechatAccount || "")
@@ -85,6 +88,23 @@ export default function SettingsPage() {
       toast.success("桥接器状态已刷新")
     } catch (value) {
       toast.error(value instanceof Error ? value.message : "刷新桥接器状态失败")
+    } finally {
+      setBusy("")
+    }
+  }
+
+  async function toggleReplies() {
+    if (replyEnabled === null) return
+    setBusy("reply-toggle")
+    try {
+      const setting = await api<{ enabled: boolean }>("/api/settings/replies", {
+        method: "PUT",
+        body: JSON.stringify({ enabled: !replyEnabled }),
+      })
+      setReplyEnabled(setting.enabled)
+      toast.success(setting.enabled ? "已开启普通成员艾特回复" : "已关闭普通成员艾特回复")
+    } catch (value) {
+      toast.error(value instanceof Error ? value.message : "保存回复开关失败")
     } finally {
       setBusy("")
     }
@@ -221,6 +241,19 @@ export default function SettingsPage() {
         </Card>
 
         <div className="space-y-5">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"><BotIcon />回复他人艾特</CardTitle>
+              <CardDescription>开启后，机器人会回复普通成员的群聊艾特及指令。管理员艾特命令始终可用，不受此开关影响。默认关闭，修改后立即生效。</CardDescription>
+            </CardHeader>
+            <CardContent className="flex items-center justify-between gap-3">
+              <span className="text-sm text-muted-foreground">{replyEnabled === null ? "读取中" : replyEnabled ? "已开启" : "已关闭"}</span>
+              <Button role="switch" aria-checked={replyEnabled ?? false} aria-label="回复他人艾特" variant={replyEnabled ? "default" : "outline"} disabled={replyEnabled === null || Boolean(busy)} onClick={toggleReplies}>
+                {busy === "reply-toggle" ? <Spinner data-icon="inline-start" /> : null}
+                {replyEnabled ? "关闭回复" : "开启回复"}
+              </Button>
+            </CardContent>
+          </Card>
           <Card>
             <CardHeader className="flex-row items-start justify-between gap-3">
               <div>

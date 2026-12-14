@@ -1,0 +1,83 @@
+﻿system:
+  alApiToken: 'xxx'
+  domain: 'http://127.0.0.1:9528'
+  newFriendNotify:
+    enable: false
+    toUser:
+      []
+  defaultRule:
+    ai: false
+    chatRank: true
+    summary: false
+    welcome: true
+    news: true
+    hotTop: false
+    aiFreeLimit: 50
+
+wechat:
+  host: '127.0.0.1:19089'
+  forward:
+    []
+
+mysql:
+  host: '127.0.0.1'
+  port: 3307
+  user: 'wechat'
+  password: 'wechat'
+  db: 'wechat'
+
+redis:
+  enable: true
+  host: '127.0.0.1'
+  port: 6379
+  password: 'flyai-redis'
+  db: 0
+
+task:
+  enable: true
+  news:
+    enable: false
+    cron: '0 8 * * *'
+  hotTop:
+    enable: false
+    cron: '0 */1 * * *'
+  syncFriends:
+    enable: true
+    cron: '*/1 * * * *'
+  groupSummary:
+    enable: false
+    cron: '30 0 * * *'
+mq:
+  enable: false
+  rabbitmq:
+    host: '127.0.0.1'
+    port: 5672
+    user: 'wechat'
+    password: 'wechat'
+    vhost: 'wechat'
+
+ai:
+  enable: false
+  model: 'gpt-4o-mini'
+  summaryModel: 'gpt-4o-mini'
+  apiKey: 'sk-xxxx'
+  baseUrl: 'https://api.openai.com'
+  personality: '你是一个友好、简洁且可靠的群聊助手。'
+  models:
+    - name: '默认'
+      model: 'gpt-4o-mini'
+      canManager: true
+
+resource:
+  introduce:
+    type: 'text'
+    path: '大家好，我是一个群聊自动化助手，可以直接@我询问问题。'
+  welcome-new:
+    type: 'emotion'
+    path: ''
+  wordcloud:
+    type: 'image'
+    path: ''
+  invitation-join-group:
+    type: 'text'
+    path: '您的邀请消息已收到，管理员稍后会处理。'

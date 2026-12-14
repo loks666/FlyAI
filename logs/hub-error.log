@@ -1,0 +1,29 @@
+2026/08/31 13:22:34 微信同步队列已启动: workers=1 queue=100
+2026/08/31 13:22:36 Docker 服务已就绪: mysql, redis
+2026/08/31 13:22:40 微信桥接器已就绪: http://127.0.0.1:19089/health
+2026/08/31 13:22:40 配置文件解析完成
+2026/08/31 13:22:40 MySQL连接成功
+2026/08/31 13:22:40 Redis连接成功: 127.0.0.1:6379 db=0
+2026/08/31 13:22:40 机器人Id: wxid_y7c49uvo47x412
+2026/08/31 13:22:40 机器人微信号: niubaidely
+2026/08/31 13:22:40 机器人名称: Fly AI
+2026/08/31 13:22:40 Redis 通讯录缓存已预热: contacts=25 groupMembers=3669 ttl=1h0m0s
+2026/08/31 13:22:40 消息插件工作池已启动: workers=4 queue=500
+2026/08/31 13:22:40 更新好友列表任务已启用，执行表达式: */1 * * * *
+2026/08/31 13:22:40 定时任务初始化成功
+2026/08/31 13:22:40 未启用MQ
+2026/08/31 13:22:40 消息接收工作池已启动: workers=4 queue=1000
+2026/08/31 13:22:41 {"success":33,"failed":0,"remote":"127.0.0.1:1383","event":"wechat_backfill_batch"}
+2026/08/31 13:22:41 {"success":156,"failed":0,"remote":"127.0.0.1:1386","event":"wechat_backfill_batch"}
+2026/08/31 13:22:42 {"success":29,"failed":0,"remote":"127.0.0.1:1387","event":"wechat_backfill_batch"}
+2026/08/31 13:22:45 {"success":76,"failed":0,"remote":"127.0.0.1:1390","event":"wechat_backfill_batch"}
+2026/08/31 13:22:46 {"success":13,"failed":0,"remote":"127.0.0.1:1393","event":"wechat_backfill_batch"}
+2026/08/31 13:25:47 {"content":"q13996527:\n我加你了","senderNickname":"清","senderGroupNickname":"清","senderWechatAccount":"","groupNickname":"上海天空之城摄影群","groupUser":"q13996527","fromUser":"51651627129@chatroom","msgId":1850383887842130499,"type":1,"backfill":false,"bytes":291,"remote":"127.0.0.1:12207","event":"wechat_message"}
+2026/08/31 13:25:47 {"content":"[3 类型消息]","senderNickname":"浩.","senderGroupNickname":"Yes工程师","senderWechatAccount":"","groupNickname":"Vue中文社区前端讨论群#25","groupUser":"wxid_7wce3ppyaga022","fromUser":"17585738561@chatroom","msgId":8857786856246472180,"type":3,"backfill":false,"bytes":293,"remote":"127.0.0.1:12210","event":"wechat_message"}
+2026/08/31 13:25:56 {"content":"[47 类型消息]","senderNickname":"浩.","senderGroupNickname":"Yes工程师","senderWechatAccount":"","groupNickname":"Vue中文社区前端讨论群#25","groupUser":"wxid_7wce3ppyaga022","fromUser":"17585738561@chatroom","msgId":4963645977153522942,"type":47,"backfill":false,"bytes":295,"remote":"127.0.0.1:6758","event":"wechat_message"}
+2026/08/31 13:27:40 {"content":"wxid_3tmvju2ozws722:\n你们一早上就唠了这两句话","senderNickname":"今晚吃啥？","senderGroupNickname":"今晚吃啥？","senderWechatAccount":"","groupNickname":"Vue中文社区前端讨论群#25","groupUser":"wxid_3tmvju2ozws722","fromUser":"17585738561@chatroom","msgId":3957908960661853870,"type":1,"backfill":false,"bytes":335,"remote":"127.0.0.1:4820","event":"wechat_message"}
+2026/08/31 13:27:53 {"content":"wxid_3tmvju2ozws722:\n是阳痿吗","senderNickname":"今晚吃啥？","senderGroupNickname":"今晚吃啥？","senderWechatAccount":"","groupNickname":"Vue中文社区前端讨论群#25","groupUser":"wxid_3tmvju2ozws722","fromUser":"17585738561@chatroom","msgId":5514712659180127787,"type":1,"backfill":false,"bytes":311,"remote":"127.0.0.1:4954","event":"wechat_message"}
+2026/08/31 13:30:43 {"content":"wxid_cbavc4borblj21:\n妈的，14代垃圾u，小问题那么多","senderNickname":"Joyc","senderGroupNickname":"Joyc","senderWechatAccount":"","groupNickname":"架构师内推⑤群","groupUser":"wxid_cbavc4borblj21","fromUser":"52851716872@chatroom","msgId":2859868637002136181,"type":1,"backfill":false,"bytes":341,"remote":"127.0.0.1:6187","event":"wechat_message"}
+2026/08/31 13:30:55 {"content":"wxid_cbavc4borblj21:\n@菜园子的幸福生活 @⁺✞ʚ卢关重度依赖ɞ✟₊ @小太之奶 @金莲+萍儿+春梅 ","senderNickname":"Joyc","senderGroupNickname":"Joyc","senderWechatAccount":"","groupNickname":"架构师内推⑤群","groupUser":"wxid_cbavc4borblj21","fromUser":"52851716872@chatroom","msgId":7999724483480907586,"type":1,"backfill":false,"bytes":405,"remote":"127.0.0.1:3622","event":"wechat_message"}
+2026/08/31 13:36:58 {"content":"wxid_lbfkbbagctde22:\n看看16","senderNickname":"Zero","senderGroupNickname":"Zero-已失业转行","senderWechatAccount":"","groupNickname":"山姆会员群","groupUser":"wxid_lbfkbbagctde22","fromUser":"53735620084@chatroom","msgId":6206603865832516651,"type":1,"backfill":false,"bytes":307,"remote":"127.0.0.1:8256","event":"wechat_message"}
+2026/08/31 13:38:18 {"content":"wxid_6n6cvwoo9w9022:\n这上面是人妻哥的烦恼吧","senderNickname":"李华飞","senderGroupNickname":"🦢","senderWechatAccount":"","groupNickname":"山姆会员群","groupUser":"wxid_6n6cvwoo9w9022","fromUser":"53735620084@chatroom","msgId":357229336469553034,"type":1,"backfill":false,"bytes":331,"remote":"127.0.0.1:9562","event":"wechat_message"}

@@ -105,6 +105,9 @@ func ensureSchema() {
 		}
 		log.Printf("数据库升级完成: 已新增%s字段", column.label)
 	}
+	if err := client.MySQL.AutoMigrate(&entity.ReplySetting{}); err != nil {
+		log.Panicf("创建回复设置表失败: %v", err)
+	}
 	hadFeatureSchedule := migrator.HasColumn(&entity.FeatureSetting{}, "Schedule")
 	hadMessageThreshold := migrator.HasColumn(&entity.FeatureSetting{}, "MessageThreshold")
 	if err := client.MySQL.AutoMigrate(&entity.FeatureSetting{}); err != nil {

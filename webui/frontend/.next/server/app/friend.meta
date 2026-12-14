@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/friend/layout,_N_T_/friend/page,_N_T_/friend"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/friend/__PAGE__",
+    "/friend",
+    "/_index",
+    "/_head"
+  ]
+}

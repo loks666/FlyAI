@@ -1,0 +1,121 @@
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] Loaded HTML Templates (25): 
+	- news
+	- footer.html
+	- friend.html
+	- groupuser.html
+	- ai
+	- groupRank
+	- head.html
+	- manager-one.html
+	- settings.html
+	- 
+	- group.html
+	- index.html
+	- notifications.html
+	- monitor
+	- welcome
+	- hotTop
+	- assistant.html
+	- components.html
+	- dormant
+	- flagTag
+	- scheduleOptions
+	- 404.html
+	- chatRank
+	- command
+	- summary
+
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (4 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (4 handlers)
+[GIN-debug] GET    /favicon.ico              --> github.com/gin-gonic/gin.(*RouterGroup).StaticFile.func1 (4 handlers)
+[GIN-debug] HEAD   /favicon.ico              --> github.com/gin-gonic/gin.(*RouterGroup).StaticFile.func1 (4 handlers)
+[GIN-debug] GET    /                         --> github.com/loks666/FlyAI/router.Init.func1 (4 handlers)
+[GIN-debug] GET    /index.html               --> github.com/loks666/FlyAI/app.Index (4 handlers)
+[GIN-debug] GET    /group.html               --> github.com/loks666/FlyAI/app.Group (4 handlers)
+[GIN-debug] GET    /friend.html              --> github.com/loks666/FlyAI/app.Friend (4 handlers)
+[GIN-debug] GET    /settings.html            --> github.com/loks666/FlyAI/app.Settings (4 handlers)
+[GIN-debug] GET    /404.html                 --> github.com/loks666/FlyAI/app.PageNotFound (4 handlers)
+[GIN-debug] PUT    /api/monitor/status       --> github.com/loks666/FlyAI/app.ChangeEnableMonitorStatus (4 handlers)
+[GIN-debug] PUT    /api/group-feature/status --> github.com/loks666/FlyAI/app.ChangeGroupFeatureStatus (4 handlers)
+[GIN-debug] GET    /api/monitor/groups       --> github.com/loks666/FlyAI/app.GetEnableMonitorGroups (4 handlers)
+[GIN-debug] PUT    /api/grouprank/status     --> github.com/loks666/FlyAI/app.ChangeEnableGroupRankStatus (4 handlers)
+[GIN-debug] PUT    /api/grouprank/skip       --> github.com/loks666/FlyAI/app.ChangeSkipGroupRankStatus (4 handlers)
+[GIN-debug] PUT    /api/news/status          --> github.com/loks666/FlyAI/app.ChangeEnableNewsStatus (4 handlers)
+[GIN-debug] PUT    /api/dormant/status       --> github.com/loks666/FlyAI/app.ChangeEnableDormantStatus (4 handlers)
+[GIN-debug] GET    /api/settings             --> github.com/loks666/FlyAI/app.GetFeatureSettings (4 handlers)
+[GIN-debug] PUT    /api/settings/time        --> github.com/loks666/FlyAI/app.UpdateFeatureSettingTime (4 handlers)
+[GIN-debug] GET    /api/owners               --> github.com/loks666/FlyAI/app.GetOwners (4 handlers)
+[GIN-debug] POST   /api/owners               --> github.com/loks666/FlyAI/app.CreateOwner (4 handlers)
+[GIN-debug] PUT    /api/owners/:id           --> github.com/loks666/FlyAI/app.UpdateOwner (4 handlers)
+[GIN-debug] DELETE /api/owners/:id           --> github.com/loks666/FlyAI/app.DeleteOwner (4 handlers)
+[GIN-debug] GET    /api/group/users          --> github.com/loks666/FlyAI/app.GetGroupUsers (4 handlers)
+[GIN-debug] POST   /api/sync/wechat          --> github.com/loks666/FlyAI/app.SyncWechatCatalog (4 handlers)
+[GIN-debug] POST   /api/tasks/weekly-rank    --> github.com/loks666/FlyAI/app.RunWeeklyRank (4 handlers)
+[GIN-debug] POST   /api/tasks/weekly-rank/all --> github.com/loks666/FlyAI/app.RunAllWeeklyRanks (4 handlers)
+[GIN-debug] POST   /api/tasks/ai-news        --> github.com/loks666/FlyAI/app.RunAINews (4 handlers)
+[GIN-debug] POST   /api/tasks/dormant        --> github.com/loks666/FlyAI/app.RunDormantReport (4 handlers)
+[GIN-debug] POST   /api/tasks/group-feature  --> github.com/loks666/FlyAI/app.RunGroupFeature (4 handlers)
+[GIN-debug] POST   /api/contacts/message     --> github.com/loks666/FlyAI/app.SendDirectMessage (4 handlers)
+[GIN] 2026/08/31 - 13:22:48 | 200 |    315.8673ms |       127.0.0.1 | GET      "/group.html"
+[GIN] 2026/08/31 - 13:22:59 | 200 |     237.795ms |       127.0.0.1 | GET      "/group.html"
+[GIN] 2026/08/31 - 13:23:00 | 304 |       535.2µs |       127.0.0.1 | GET      "/assets/js/index.js?v=20260831-feature-cards-1"
+[GIN] 2026/08/31 - 13:23:12 | 200 |     86.2966ms |       127.0.0.1 | PUT      "/api/group-feature/status"
+[GIN] 2026/08/31 - 13:23:12 | 200 |    117.3758ms |       127.0.0.1 | GET      "/group.html"
+[GIN] 2026/08/31 - 13:23:13 | 200 |    101.9157ms |       127.0.0.1 | PUT      "/api/group-feature/status"
+[GIN] 2026/08/31 - 13:23:13 | 200 |     117.887ms |       127.0.0.1 | GET      "/group.html"
+
+2026/08/31 13:25:47 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[1.511ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 1850383887842130499 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:25:48 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.708ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 8857786856246472180 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:25:48 [32mD:/Programs/Project/Github/FlyAI/service/friend.go:209 [33mSLOW SQL >= 200ms
+[0m[31;1m[330.765ms] [33m[rows:1][35m UPDATE `t_friend` SET `last_active`='2026-08-31 13:25:46' WHERE wxid = '17585738561@chatroom'[0m
+
+2026/08/31 13:25:56 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.468ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 4963645977153522942 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:27:40 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.144ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 3957908960661853870 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:27:41 [32mD:/Programs/Project/Github/FlyAI/service/message.go:60 [33mSLOW SQL >= 200ms
+[0m[31;1m[386.587ms] [33m[rows:1][35m INSERT INTO `t_message` (`create_time`,`create_at`,`type`,`content`,`display_full_content`,`from_user`,`group_user`,`sender_nickname`,`sender_group_nickname`,`sender_wechat_account`,`group_nickname`,`to_user`,`raw`,`msg_id`) VALUES (1788154058,'2026-08-31 13:27:38',1,'wxid_3tmvju2ozws722:
+你们一早上就唠了这两句话','','17585738561@chatroom','wxid_3tmvju2ozws722','今晚吃啥？','今晚吃啥？','','Vue中文社区前端讨论群#25','wxid_y7c49uvo47x412','{"msgId": 3957908960661853870, "createTime": 1788154058, "content": "wxid_3tmvju2ozws722:\nwxid_3tmvju2ozws722:\n你们一早上就唠了这两句话", "displayFullContent": "", "fromUser": "17585738561@chatroom", "msgSequence": 1788154058000, "pid": 0, "signature": "", "toUser": "wxid_y7c49uvo47x412", "type": 1, "isBackfill": false}',3957908960661853870)[0m
+
+2026/08/31 13:27:53 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[1.927ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 5514712659180127787 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:30:43 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.109ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 2859868637002136181 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:30:43 [32mD:/Programs/Project/Github/FlyAI/service/message.go:60 [33mSLOW SQL >= 200ms
+[0m[31;1m[283.440ms] [33m[rows:1][35m INSERT INTO `t_message` (`create_time`,`create_at`,`type`,`content`,`display_full_content`,`from_user`,`group_user`,`sender_nickname`,`sender_group_nickname`,`sender_wechat_account`,`group_nickname`,`to_user`,`raw`,`msg_id`) VALUES (1788154241,'2026-08-31 13:30:41',1,'wxid_cbavc4borblj21:
+妈的，14代垃圾u，小问题那么多','','52851716872@chatroom','wxid_cbavc4borblj21','Joyc','Joyc','','架构师内推⑤群','wxid_y7c49uvo47x412','{"msgId": 2859868637002136181, "createTime": 1788154241, "content": "wxid_cbavc4borblj21:\nwxid_cbavc4borblj21:\n妈的，14代垃圾u，小问题那么多", "displayFullContent": "", "fromUser": "52851716872@chatroom", "msgSequence": 1788154241000, "pid": 0, "signature": "", "toUser": "wxid_y7c49uvo47x412", "type": 1, "isBackfill": false}',2859868637002136181)[0m
+
+2026/08/31 13:30:55 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.159ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 7999724483480907586 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:30:55 [32mD:/Programs/Project/Github/FlyAI/service/message.go:60 [33mSLOW SQL >= 200ms
+[0m[31;1m[364.301ms] [33m[rows:1][35m INSERT INTO `t_message` (`create_time`,`create_at`,`type`,`content`,`display_full_content`,`from_user`,`group_user`,`sender_nickname`,`sender_group_nickname`,`sender_wechat_account`,`group_nickname`,`to_user`,`raw`,`msg_id`) VALUES (1788154251,'2026-08-31 13:30:51',1,'wxid_cbavc4borblj21:
+@菜园子的幸福生活 @⁺✞ʚ卢关重度依赖ɞ✟₊ @小太之奶 @金莲+萍儿+春梅 ','','52851716872@chatroom','wxid_cbavc4borblj21','Joyc','Joyc','','架构师内推⑤群','wxid_y7c49uvo47x412','{"msgId": 7999724483480907586, "createTime": 1788154251, "content": "wxid_cbavc4borblj21:\nwxid_cbavc4borblj21:\n@菜园子的幸福生活 @⁺✞ʚ卢关重度依赖ɞ✟₊ @小太之奶 @金莲+萍儿+春梅 ", "displayFullContent": "", "fromUser": "52851716872@chatroom", "msgSequence": 1788154251000, "pid": 0, "signature": "", "toUser": "wxid_y7c49uvo47x412", "type": 1, "isBackfill": false}',7999724483480907586)[0m
+
+2026/08/31 13:36:58 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.565ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 6206603865832516651 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:38:18 [31;1mD:/Programs/Project/Github/FlyAI/service/message.go:26 [35;1mrecord not found
+[0m[33m[2.136ms] [34;1m[rows:0][0m SELECT * FROM `t_message` WHERE msg_id = 357229336469553034 ORDER BY `t_message`.`msg_id` LIMIT 1
+
+2026/08/31 13:38:19 [32mD:/Programs/Project/Github/FlyAI/service/message.go:60 [33mSLOW SQL >= 200ms
+[0m[31;1m[1166.514ms] [33m[rows:1][35m INSERT INTO `t_message` (`create_time`,`create_at`,`type`,`content`,`display_full_content`,`from_user`,`group_user`,`sender_nickname`,`sender_group_nickname`,`sender_wechat_account`,`group_nickname`,`to_user`,`raw`,`msg_id`) VALUES (1788154695,'2026-08-31 13:38:15',1,'wxid_6n6cvwoo9w9022:
+这上面是人妻哥的烦恼吧','','53735620084@chatroom','wxid_6n6cvwoo9w9022','李华飞','🦢','','山姆会员群','wxid_y7c49uvo47x412','{"msgId": 357229336469553034, "createTime": 1788154695, "content": "wxid_6n6cvwoo9w9022:\nwxid_6n6cvwoo9w9022:\n这上面是人妻哥的烦恼吧", "displayFullContent": "", "fromUser": "53735620084@chatroom", "msgSequence": 1788154695000, "pid": 0, "signature": "", "toUser": "wxid_y7c49uvo47x412", "type": 1, "isBackfill": false}',357229336469553034)[0m
+
+2026/08/31 13:38:20 [32mD:/Programs/Project/Github/FlyAI/service/friend.go:201 [33mSLOW SQL >= 200ms
+[0m[31;1m[1125.078ms] [33m[rows:1][35m UPDATE `t_group_user` SET `last_active`='2026-08-31 13:38:15' WHERE group_id = '53735620084@chatroom' AND wxid = 'wxid_6n6cvwoo9w9022'[0m
+
+2026/08/31 13:38:21 [32mD:/Programs/Project/Github/FlyAI/service/friend.go:209 [33mSLOW SQL >= 200ms
+[0m[31;1m[233.184ms] [33m[rows:1][35m UPDATE `t_friend` SET `last_active`='2026-08-31 13:38:15' WHERE wxid = '53735620084@chatroom'[0m

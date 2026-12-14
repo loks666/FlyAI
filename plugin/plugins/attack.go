@@ -19,6 +19,9 @@ var attackRepliesPath = filepath.Join("utils", "attack.json")
 // which group the sender uses to mention the robot.
 func AttackReply(ctx *plugin.MessageContext) {
 	ctx.Abort()
+	if !service.NonOwnerRepliesEnabled() {
+		return
+	}
 	action := service.BeginNonOwnerReply(ctx.GroupUser)
 	if action == service.NonOwnerReplyIgnore {
 		return
